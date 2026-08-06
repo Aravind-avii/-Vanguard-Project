@@ -110,9 +110,9 @@ at scale.
 
 _Fill in from your run (Cell 7 table + Cell 6 / W2 output):_
 
-- Exact optimum: `[fill in]`, selected assets `[fill in]`
-- CVaR-QAOA matched exact optimum: `[True/False]`
-- Warm-start QAOA matched exact optimum: `[True/False]`
+- Exact optimum: `0.518`, selected assets `[A0, A1, A3]`
+- CVaR-QAOA matched exact optimum: `True`
+- Warm-start QAOA matched exact optimum: `True`
 - Hard-constraint breaches across all solvers: **0**
 
 ## 8. Limitations & honest scope
