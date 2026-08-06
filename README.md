@@ -1,4 +1,4 @@
-# Quantum Portfolio Co-Pilot — WISER × Vanguard Challenge 2026
+# Quantum Portfolio — WISER Vanguard Challenge 2026
 
 A quantum–classical prototype for **Multi-Asset Portfolio Construction**. We
 formulate asset selection as a QUBO, solve it with three QAOA variants
