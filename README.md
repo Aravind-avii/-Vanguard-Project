@@ -133,7 +133,7 @@ _Fill in from your run (Cell 7 table + Cell 6 / W2 output):_
 
 ## 10. How to run
 
-1. Open `portfolio_qaoa.ipynb` in Google Colab.
+1. Open `Aravind_Vanguard-Project.ipynb` in Google Colab.
 2. Run **Cell 1** (install), then all cells top to bottom.
 3. **Runtime → Restart and run all** to confirm clean reproducibility.
 
@@ -145,6 +145,4 @@ _Fill in from your run (Cell 7 table + Cell 6 / W2 output):_
 - P. Barkoutsos et al., *Improving Variational Quantum Optimization using CVaR*, Quantum 4, 256 (2020).
 - D. J. Egger, J. Marecek, S. Woerner, *Warm-starting quantum optimization*, arXiv:2009.10095 (2021).
 
-## Contributors
 
-_List each member and their specific contribution (required by the challenge)._
