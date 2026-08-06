@@ -145,4 +145,8 @@ _Fill in from your run (Cell 7 table + Cell 6 / W2 output):_
 - P. Barkoutsos et al., *Improving Variational Quantum Optimization using CVaR*, Quantum 4, 256 (2020).
 - D. J. Egger, J. Marecek, S. Woerner, *Warm-starting quantum optimization*, arXiv:2009.10095 (2021).
 
+## Done by
+
+- Bandaru Aravind - aravindb2104@gmail.com - +91 9490087135
+
 
